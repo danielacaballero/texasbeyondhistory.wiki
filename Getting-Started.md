@@ -1,4 +1,3 @@
- # Getting Started
 This section will include all the preliminary steps before getting to the workflow
 ### Installing Git
 Download Git for Windows if you do not already have it. You should use all the default configurations.
