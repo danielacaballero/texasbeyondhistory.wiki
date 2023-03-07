@@ -1,4 +1,3 @@
-#Getting Started
  # Getting Started
 This section will include all the preliminary steps before getting to the workflow
 ### Installing Git
