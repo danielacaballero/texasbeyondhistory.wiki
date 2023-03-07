@@ -27,5 +27,20 @@ With Git LFS
 ### Step 1
 Download git LFS extension from website
 
+https://git-lfs.com/
+
+![image](https://user-images.githubusercontent.com/103849472/223516255-3f6e19c4-72be-4e18-a954-3ec4cd5faa69.png)
+
 ### Step 2
 Open windows Command Prompt from Windows Search
+
+<img width="300" height="400" alt="image" src="https://user-images.githubusercontent.com/103849472/223516547-3a49b226-d28f-4121-a8b6-e40f61694f06.png">
+
+
+Run the `git lfs install` command
+![image](https://user-images.githubusercontent.com/103849472/223517276-71a821b7-6efa-4246-8d6b-2662082b1521.png)
+
+### Clone the Repository
+(aka get Texas Beyond History project files)
+
+Like I mentioned above, the repository is all the files of the project. A ***remote*** repository has all the code files that exist on GitHub, it is remote because it exists online and anyone can see it. A ***local*** repository is the code files for the project on your computer that only you have access to. We will see why these two are important later on.
